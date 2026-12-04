@@ -58,9 +58,9 @@
     File Name      : Install-OOShutUp10.ps1
     Author         : Kyle C. Rode / myTech.Today
     Company        : myTech.Today
-    Version        : 2.3.0
+    Version        : 2.3.1
     DateCreated    : 2025-01-08
-    LastModified   : 2026-10-31
+    LastModified   : 2026-12-03
     Copyright      : (c) 2025 myTech.Today. All rights reserved.
     Prerequisite   : PowerShell 5.1+, Administrator privileges
 
@@ -449,7 +449,7 @@ $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 
 # Script metadata
-$script:ScriptVersion = '2.3.0'
+$script:ScriptVersion = '2.3.1'
 
 # Default installation paths
 $DefaultScriptRoot = "$env:USERPROFILE\myTech.Today\scripts\Install-OOShutUp10"

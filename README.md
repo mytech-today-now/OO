@@ -592,6 +592,7 @@ This script was developed based on requirements for automated O&O ShutUp10++ ins
 - **v2.1.0** - Added `-NonInteractive` switch for GUI/automated contexts
 - **v2.2.0** - Requires an interactive profile review or an exact approved digest for unattended runs
 - **v2.3.0** - Adds reviewed per-setting scope, machine-only SYSTEM reapplication, and a pinned manifest digest
+- **v2.3.1** - Improves setup-only installation, launch safety, scheduled-task reliability, recovery guidance, and offline validation
 
 For unversioned changes, see [CHANGELOG.md](CHANGELOG.md).
 
